@@ -16,7 +16,7 @@ import org.springframework.stereotype.Component;
 //@XSlf4j
 public class MiPrimerStreamtopology {
     private final Logger logger = LoggerFactory.getLogger(MiPrimerStreamtopology.class);
-    public static String MENSAJE = "mensaje";
+    public static String MENSAJE = "pruebita";
     public static String OUTPUT_MENSAJE = "output-mensaje";
     @Autowired
     public void procesar(StreamsBuilder streamBuilder){
